@@ -1,0 +1,51 @@
+{
+  "_info": "Diese Datei steuert den Launcher aus der Ferne. Nach dem Speichern sehen alle Spieler die Änderungen beim nächsten Launcher-Start (oder nach spätestens 5 Minuten).",
+  "season": "christmas",
+  "heroBanner": "",
+  "announcement": {
+    "id": "charity-2026",
+    "kicker": "CHRISTMAS CHARITY",
+    "title": "Unsere Christmas Charity 2026 läuft!",
+    "text": "Gemeinsam Gutes tun: Alle Infos zur diesjährigen Spendenaktion findest du auf unserer Charity-Seite.",
+    "image": "",
+    "button": {
+      "label": "ZUR CHARITY-SEITE",
+      "url": "https://charity-spassfabrik.netlify.app/"
+    }
+  },
+  "streamers": [
+    "albundy__live",
+    "freshtoxic"
+  ],
+  "youtube": {
+    "videoUrl": "https://www.youtube.com/watch?v=oM8FWzjeAX4",
+    "label": "CHRISTMAS UPDATE TRAILER"
+  },
+  "news": [
+    {
+      "tag": "CHARITY",
+      "title": "Christmas Charity ist gestartet",
+      "text": "Unsere jährliche Weihnachts-Spendenaktion läuft. Alle Infos auf der Charity-Seite.",
+      "date": "2026-11-28"
+    },
+    {
+      "tag": "UPDATE",
+      "title": "Der neue Spassfabrik-Launcher",
+      "text": "Alles mit einem Klick installieren und direkt auf den Server joinen.",
+      "date": "2026-11-28"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "28.11.2026",
+      "title": "Der Spassfabrik-Launcher ist da",
+      "items": [
+        "Alles mit einem Klick installieren",
+        "Direkt auf den Server joinen",
+        "Live-Reiter mit unseren Streamern",
+        "Trailer direkt im Launcher ansehen"
+      ]
+    }
+  ]
+}
